@@ -1,0 +1,129 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "shift shift": "file_finder::Toggle",
+      "ctrl-' ctrl-enter": "terminal_panel::Toggle",
+      "ctrl-`": "workspace::NewTerminal",
+      "ctrl-shift-`": "terminal_panel::Toggle",
+
+      "alt-s": "zed::OpenSettingsFile",
+      "alt-k": "zed::OpenKeymapFile",
+
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneDown",
+      "ctrl-u": "workspace::ActivatePaneRight",
+    },
+
+    "unbind": {
+      "ctrl-shift-`": "workspace::NewTerminal",
+      "ctrl-`": "terminal_panel::Toggle",
+      "ctrl-alt-b": "workspace::ToggleRightDock",
+    },
+  },
+
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j j": "vim::NormalBefore",
+      "j k": "vim::NormalBefore",
+    },
+  },
+
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "'": "vim::RepeatFind",
+      "U": "editor::Redo",
+
+      "ctrl-j": "workspace::ActivatePaneLeft",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneDown",
+      "ctrl-o": "workspace::ActivatePaneRight",
+
+      "g n": "editor::SelectAllMatches",
+
+      "space f": "editor::Format",
+      "space i": "editor::OrganizeImports",
+
+      "space j": "editor::GoToDiagnostic",
+      "space '": "editor::GoToPreviousDiagnostic",
+
+      "space p": "command_palette::Toggle",
+
+      "space ;": "workspace::ToggleRightDock",
+
+      "space c l": "workspace::ToggleCenteredLayout",
+
+      "space e": "project_panel::ToggleFocus",
+      "space \\": "project_panel::CollapseAllEntries",
+
+      "space o": "outline::Toggle",
+
+      "space w": "pane::CloseActiveItem",
+      "space q a": "pane::CloseAllItems",
+
+      "space h": "editor::Hover",
+      "space m": "pane::TogglePreviewTab",
+
+      "space v": "pane::SplitRight",
+      "space s": "pane::SplitDown",
+    },
+  },
+
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-shift-/": "editor::ShowCompletions",
+
+      "ctrl-shift-r": "pane::SplitRight",
+
+      "ctrl-shift-d": "editor::DuplicateLineDown",
+
+      "ctrl-[": "editor::UnfoldLines",
+      "ctrl-]": "editor::Fold",
+
+      "ctrl-alt-[": "editor::UnfoldAll",
+      "ctrl-alt-]": "editor::FoldAll",
+    },
+  },
+
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-shift-b": "workspace::ToggleLeftDock",
+    },
+
+    "unbind": {
+      "ctrl-\\": "workspace::ToggleLeftDock",
+    },
+  },
+
+  {
+    "context": "vim_mode == normal || vim_mode == visual",
+    "bindings": {
+      "j": "vim::Left",
+      "k": "vim::Up",
+      "l": "vim::Down",
+      ";": "vim::Right",
+    },
+  },
+
+  {
+    "context": "!Editor",
+    "bindings": {
+      "l": "menu::SelectNext",
+      "k": "menu::SelectPrevious",
+      "o": "project_panel::OpenPermanent",
+    },
+  },
+
+  {
+    "bindings": {
+      "ctrl-\\": "project_panel::Toggle",
+
+      "alt-shift-v": "workspace::ToggleVimMode",
+    },
+  },
+]
