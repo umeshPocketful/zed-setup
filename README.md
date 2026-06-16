@@ -29,27 +29,29 @@ Everything non-essential is hidden. Quick reference for what's off and where to 
 ### Hidden UI Elements
 | What | Setting | Re-enable |
 |---|---|---|
-| Git status in tabs/panel | `tabs.git_status: false`, `project_panel.git_status: false` | Flip to `true` |
 | Scrollbars | `scrollbar.show: "never"` | Change to `"auto"` |
 | Indent guides | `indent_guides.enabled: false` | Flip to `true` |
 | Inlay hints | `inlay_hints.enabled: false` | Flip to `true` |
 | Inline code actions | `inline_code_actions: false` | Flip to `true` |
 | Current line highlight | `current_line_highlight: "none"` | Try `"gutter"` or `"line"` |
 | Breadcrumbs | `toolbar.breadcrumbs: false` | Flip to `true` |
-| Terminal button | `terminal.button: false` | Flip to `true` |
 | Search button | `search.button: false` | Flip to `true` |
-| Git panel button | `git_panel.button: false` | Flip to `true` |
 | Diagnostics button | `diagnostics.button: false` | Flip to `true` |
 | Status bar items | Various `false`/`"disabled"` under `status_bar` | Flip individually |
 | Agent/AI button | `agent.button: false` | Flip to `true` |
 | Collaboration panel | `collaboration_panel.button: false` | Flip to `true` |
+| Branch status icon | `title_bar.show_branch_status_icon: false` | Flip to `true` |
 
 ### Still Visible
+- **Git status in tabs** — `tabs.git_status: true`
+- **Git status in project panel** — `project_panel.git_status: true`
 - **Git inline blame** — `git.inline_blame.enabled: true`
 - **Git gutter** — `git.git_gutter: "tracked_files"` (shows changed lines)
+- **Git panel button** — `git_panel.button: true`
 - **Outline panel git status** — `outline_panel.git_status: true`
-- **Tab bar** — `tab_bar.show: true` (tabs visible, nav buttons hidden)
-- **Project panel** — starts open, docked right, width 400px
+- **Tab bar** — `tab_bar.show: true`, tab bar buttons visible
+- **Project panel** — starts open, docked right, width 400px, button visible
+- **Terminal button** — `terminal.button: true`
 - **Diagnostics in panel** — `project_panel.show_diagnostics: "errors"` (errors only)
 - **Fold controls** in gutter — `gutter.folds: true`
 
@@ -205,10 +207,10 @@ In menus (`!Editor` context):
 
 ## Quick Tweaks Cheatsheet
 
-**Re-enable git status in file tree:**
+**Hide git status in file tree:**
 ```json
-"project_panel": { "git_status": true }
-"tabs": { "git_status": true }
+"project_panel": { "git_status": false }
+"tabs": { "git_status": false }
 ```
 
 **Show scrollbar:**
